@@ -1,0 +1,19 @@
+----------------- 07/08/2025 -----------------
+
+pybiz25
+┣ backend
+┣ data
+┃ ┣ data_preprocessing
+┃ ┃ ┗ data_clean.py
+┃ ┣ data_processed
+┃ ┃ ┗ data_show.py
+┃ ┗ data_raw
+┃ ┃ ┗ read_data.py
+┣ frontend
+┃ ┗ reflex
+┃ ┃ ┗ config.py
+┣ pybiz25.tree
+┣ README.md
+┗ requirements.txt
+
+------------------------------------------------
